@@ -1,0 +1,16 @@
+Delivery = DATATABLE("MonthNo", INTEGER, "Segment", STRING, "Orders", INTEGER, "OnTime", INTEGER, {
+{1, "North", 200, 180},
+{2, "North", 250, 230},
+{3, "North", 300, 270},
+{4, "North", 350, 301},
+{5, "North", 400, 332},
+{6, "North", 500, 400},
+{1, "South", 250, 210},
+{2, "South", 300, 255},
+{3, "South", 320, 288},
+{4, "South", 350, 322},
+{5, "South", 400, 372},
+{6, "South", 450, 423}
+})
+
+On-time rate = DIVIDE(SUM(Delivery[OnTime]), SUM(Delivery[Orders]))

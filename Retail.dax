@@ -1,0 +1,16 @@
+Retail = DATATABLE("MonthNo", INTEGER, "Segment", STRING, "Revenue", INTEGER, "Cost", INTEGER, {
+{1, "Online", 80, 60},
+{2, "Online", 90, 68},
+{3, "Online", 85, 60},
+{4, "Online", 117, 87},
+{5, "Online", 136, 98},
+{6, "Online", 160, 120},
+{1, "Store", 72, 45},
+{2, "Store", 85, 55},
+{3, "Store", 92, 57},
+{4, "Store", 88, 58},
+{5, "Store", 96, 60},
+{6, "Store", 110, 66}
+})
+
+Margin = DIVIDE(SUM(Retail[Revenue]) - SUM(Retail[Cost]), SUM(Retail[Revenue]))
