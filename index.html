@@ -313,7 +313,7 @@ function draw(time){
  ctx.globalAlpha=.55+.4*Math.cos(t*3+j*.09)
  ctx.beginPath();ctx.arc(x,y,2.1+Math.abs(j)*.14,0,7);ctx.fill()
  }}
- if(time<4900&&!matchMedia('(prefers-reduced-motion: reduce)').matches)requestAnimationFrame(now=>draw(now-start))
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)requestAnimationFrame(now=>draw(now-start))
 }
 const start=performance.now();draw(0)
 </script></body>
