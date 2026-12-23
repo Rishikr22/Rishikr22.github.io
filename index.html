@@ -6,7 +6,28 @@
 <meta name="theme-color" content="#0b0d0f">
 <title>Rishi Kumar — Data & AI Portfolio</title>
 <link rel="stylesheet" href="style.css">
-</head>
+<style>
+:root{--muted:#acb6bb;--accent:#adf9ce}
+.hero h1 span{color:var(--accent);-webkit-text-stroke:0}
+.hero .hero-copy{max-width:min(440px,48%)}
+.hero .hero-line{font-size:clamp(22px,3vw,34px);font-weight:600}
+.hero canvas{position:absolute!important;right:0;top:15%;width:51%;height:72%;z-index:0!important;pointer-events:none}
+.actions a,.demo button{border-radius:30px}
+.studies{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:28px 0}
+.demo{border:1px solid #30383c;background:linear-gradient(150deg,#152224,#101316 55%);padding:clamp(16px,2vw,28px);border-radius:16px;min-width:0;--ink:var(--accent)}
+.demo+article{--ink:#a5c4ff}
+.demo small,.demo a,.demo summary{color:var(--ink);font:12px monospace}
+.demo h3{font-size:24px;letter-spacing:-1px;margin:12px 0}
+.demo p{font-size:14px;color:#c2ccce}
+.demo button{background:none;border:1px solid #475052;color:white;font-size:13px;padding:5px 15px;margin-right:6px;cursor:pointer}
+.demo button[aria-pressed=true]{background:var(--ink);color:#081212}
+.bars{display:flex;justify-content:space-around;align-items:end;text-align:center;font:12px monospace;background:repeating-linear-gradient(0deg,transparent 0 39px,#ffffff0d 39px 40px)}
+.bars i{display:block;width:clamp(20px,3vw,38px);margin:7px auto;background:linear-gradient(var(--ink),color-mix(in srgb,var(--ink) 35%,transparent));border-radius:5px 5px 0 0;transform-origin:bottom;animation:grow .65s both}
+@keyframes grow{from{transform:scaleY(0)}}
+summary{cursor:pointer;padding:10px 0}
+@media(max-width:850px){.studies{grid-template-columns:1fr}.hero canvas{width:60%;right:-14%;top:9%;height:43%;opacity:.68}.hero .hero-copy{max-width:100%}.hero h1{letter-spacing:-5px}.hero{padding-top:115px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1!important;transform:none!important}}
+</style></head>
 <body>
 
 <div class="cursor-glow"></div>
@@ -27,11 +48,11 @@
 
 <main>
 
-<section id="home" class="hero">
+<section id="home" class="hero"><canvas aria-hidden="true"></canvas>
   <div class="eyebrow reveal">B.TECH AI & ML · 2027 · DELHI, INDIA</div>
   <h1 class="reveal">Rishi<br><span>Kumar</span></h1>
-  <p class="hero-line reveal"><span class="scramble-word" data-words="Data Science|AI/ML Student|Python Developer|Data Scientist">Data Science</span><span class="hero-dot"> · </span>Python · AI/ML</p>
-  <p class="hero-copy reveal">B.Tech Artificial Intelligence & Machine Learning student focused on Python, SQL, data visualization and data science.</p>
+  <p class="hero-line reveal">Data analytics & AI</p>
+<p class="hero-copy reveal">I’m an AI & ML student at GGSIPU in New Delhi. I use Python, SQL and Power BI to explore questions about education and business.</p>
   <div class="actions reveal">
     <a class="primary" href="#projects">Explore my work ↓</a>
     <a class="secondary" href="#resume">View Resume</a>
@@ -44,7 +65,7 @@
 <section id="about" class="section reveal">
   <div class="section-label">01 / ABOUT</div>
   <div class="section-content about-grid">
-    <div><span class="kicker">PROFILE</span><h2>Building an analytical foundation for the future of AI.</h2></div>
+    <div><span class="kicker">PROFILE</span><h2>How I work with data</h2></div>
     <div class="copy">
       <p>I’m a B.Tech AI & ML student at University School of Automation and Robotics (GGSIPU), with a Diploma in Computer Science Engineering.</p>
       <p>I enjoy working with data, finding patterns, cleaning datasets and turning analysis into visual stories.</p>
@@ -57,7 +78,7 @@
   <div class="section-label">02 / WORK</div>
   <div class="section-content">
     <span class="kicker">PROJECT-BASED EXPERIENCE</span>
-    <h2>Where I’ve worked</h2>
+    <h2>Internship & training</h2>
 
     <article class="work-card">
       <div class="work-date">22 JUN — 31 JUL 2026</div>
@@ -94,12 +115,12 @@
   </div>
 </section>
 
-<section id="projects" class="section reveal">
+<section id="projects" class="section">
   <div class="section-label">03 / PROJECTS</div>
   <div class="section-content">
-    <span class="kicker">SELECTED WORK</span>
-    <h2>Things I’ve built</h2>
-    <div class="project-grid">
+    <span class="kicker">PORTFOLIO</span>
+    <h2>Selected projects</h2>
+    <p class="intro">Interactive web previews with sample data and DAX for Power BI Desktop.</p><div class="studies"><article class="demo"><small>POWER BI / 01 · SAMPLE DATA</small><h3>Retail profitability</h3><p>Which channel keeps more of each rupee in sales?</p><div><button aria-pressed="true">Online</button><button aria-pressed="false">Store</button></div><div class="plot" ><p>Margin · Jan–Jun</p><div class="bars"><div title="Revenue 80, Cost 60">25%<i style="height:75px;animation-delay:0ms"></i>Jan</div><div title="Revenue 90, Cost 68">24%<i style="height:72px;animation-delay:65ms"></i>Feb</div><div title="Revenue 85, Cost 60">29%<i style="height:87px;animation-delay:130ms"></i>Mar</div><div title="Revenue 117, Cost 87">26%<i style="height:78px;animation-delay:195ms"></i>Apr</div><div title="Revenue 136, Cost 98">28%<i style="height:84px;animation-delay:260ms"></i>May</div><div title="Revenue 160, Cost 120">25%<i style="height:75px;animation-delay:325ms"></i>Jun</div></div></div><div class="plot" hidden><p>Margin · Jan–Jun</p><div class="bars"><div title="Revenue 72, Cost 45">38%<i style="height:114px;animation-delay:0ms"></i>Jan</div><div title="Revenue 85, Cost 55">35%<i style="height:105px;animation-delay:65ms"></i>Feb</div><div title="Revenue 92, Cost 57">38%<i style="height:114px;animation-delay:130ms"></i>Mar</div><div title="Revenue 88, Cost 58">34%<i style="height:102px;animation-delay:195ms"></i>Apr</div><div title="Revenue 96, Cost 60">38%<i style="height:114px;animation-delay:260ms"></i>May</div><div title="Revenue 110, Cost 66">40%<i style="height:120px;animation-delay:325ms"></i>Jun</div></div></div><p>Online sales reached ₹160k in June, but the store kept 40% of sales as gross profit compared with 25% online.</p><details><summary>Build in Power BI ↗</summary><p>In Power BI Desktop, paste the first expression into New table and the second into New measure. Format the measure as a percentage. Plot it by MonthNo in a column chart and add a Segment slicer. Amounts are in thousands of rupees.</p><a download="Retail.dax" href="data:text/plain;charset=utf-8,Retail%20%3D%20DATATABLE(%22MonthNo%22%2C%20INTEGER%2C%20%22Segment%22%2C%20STRING%2C%20%22Revenue%22%2C%20INTEGER%2C%20%22Cost%22%2C%20INTEGER%2C%20%7B%0A%7B1%2C%20%22Online%22%2C%2080%2C%2060%7D%2C%0A%7B2%2C%20%22Online%22%2C%2090%2C%2068%7D%2C%0A%7B3%2C%20%22Online%22%2C%2085%2C%2060%7D%2C%0A%7B4%2C%20%22Online%22%2C%20117%2C%2087%7D%2C%0A%7B5%2C%20%22Online%22%2C%20136%2C%2098%7D%2C%0A%7B6%2C%20%22Online%22%2C%20160%2C%20120%7D%2C%0A%7B1%2C%20%22Store%22%2C%2072%2C%2045%7D%2C%0A%7B2%2C%20%22Store%22%2C%2085%2C%2055%7D%2C%0A%7B3%2C%20%22Store%22%2C%2092%2C%2057%7D%2C%0A%7B4%2C%20%22Store%22%2C%2088%2C%2058%7D%2C%0A%7B5%2C%20%22Store%22%2C%2096%2C%2060%7D%2C%0A%7B6%2C%20%22Store%22%2C%20110%2C%2066%7D%0A%7D)%0A%0AMargin%20%3D%20DIVIDE(SUM(Retail%5BRevenue%5D)%20-%20SUM(Retail%5BCost%5D)%2C%20SUM(Retail%5BRevenue%5D))">Download DAX ↓</a></details></article><article class="demo"><small>POWER BI / 02 · SAMPLE DATA</small><h3>Delivery reliability</h3><p>Did delivery performance hold up as order volume grew?</p><div><button aria-pressed="true">North</button><button aria-pressed="false">South</button></div><div class="plot" ><p>On-time rate · Jan–Jun</p><div class="bars"><div title="Orders 200, OnTime 180">90%<i style="height:121.50000000000001px;animation-delay:0ms"></i>Jan</div><div title="Orders 250, OnTime 230">92%<i style="height:124.2px;animation-delay:65ms"></i>Feb</div><div title="Orders 300, OnTime 270">90%<i style="height:121.50000000000001px;animation-delay:130ms"></i>Mar</div><div title="Orders 350, OnTime 301">86%<i style="height:116.10000000000001px;animation-delay:195ms"></i>Apr</div><div title="Orders 400, OnTime 332">83%<i style="height:112.05000000000001px;animation-delay:260ms"></i>May</div><div title="Orders 500, OnTime 400">80%<i style="height:108px;animation-delay:325ms"></i>Jun</div></div></div><div class="plot" hidden><p>On-time rate · Jan–Jun</p><div class="bars"><div title="Orders 250, OnTime 210">84%<i style="height:113.4px;animation-delay:0ms"></i>Jan</div><div title="Orders 300, OnTime 255">85%<i style="height:114.75000000000001px;animation-delay:65ms"></i>Feb</div><div title="Orders 320, OnTime 288">90%<i style="height:121.50000000000001px;animation-delay:130ms"></i>Mar</div><div title="Orders 350, OnTime 322">92%<i style="height:124.2px;animation-delay:195ms"></i>Apr</div><div title="Orders 400, OnTime 372">93%<i style="height:125.55000000000001px;animation-delay:260ms"></i>May</div><div title="Orders 450, OnTime 423">94%<i style="height:126.9px;animation-delay:325ms"></i>Jun</div></div></div><p>North doubled its February volume by June while its on-time rate fell from 92% to 80%. South reached 94% in June.</p><details><summary>Build in Power BI ↗</summary><p>In Power BI Desktop, paste the first expression into New table and the second into New measure. Format the measure as a percentage. Plot it by MonthNo in a column chart and add a Segment slicer. Counts represent orders.</p><a download="Delivery.dax" href="data:text/plain;charset=utf-8,Delivery%20%3D%20DATATABLE(%22MonthNo%22%2C%20INTEGER%2C%20%22Segment%22%2C%20STRING%2C%20%22Orders%22%2C%20INTEGER%2C%20%22OnTime%22%2C%20INTEGER%2C%20%7B%0A%7B1%2C%20%22North%22%2C%20200%2C%20180%7D%2C%0A%7B2%2C%20%22North%22%2C%20250%2C%20230%7D%2C%0A%7B3%2C%20%22North%22%2C%20300%2C%20270%7D%2C%0A%7B4%2C%20%22North%22%2C%20350%2C%20301%7D%2C%0A%7B5%2C%20%22North%22%2C%20400%2C%20332%7D%2C%0A%7B6%2C%20%22North%22%2C%20500%2C%20400%7D%2C%0A%7B1%2C%20%22South%22%2C%20250%2C%20210%7D%2C%0A%7B2%2C%20%22South%22%2C%20300%2C%20255%7D%2C%0A%7B3%2C%20%22South%22%2C%20320%2C%20288%7D%2C%0A%7B4%2C%20%22South%22%2C%20350%2C%20322%7D%2C%0A%7B5%2C%20%22South%22%2C%20400%2C%20372%7D%2C%0A%7B6%2C%20%22South%22%2C%20450%2C%20423%7D%0A%7D)%0A%0AOn-time%20rate%20%3D%20DIVIDE(SUM(Delivery%5BOnTime%5D)%2C%20SUM(Delivery%5BOrders%5D))">Download DAX ↓</a></details></article></div><div class="project-grid">
       <article class="project-card"><span>01</span><h3>Student Academic Performance Analysis</h3><p>Analyzed academic performance in relation to demographic and socio-economic factors, identifying patterns and correlations with external variables.</p><div class="tags"><span>Python</span><span>Pandas</span><span>Power BI</span></div></article>
       <article class="project-card"><span>02</span><h3>Interactive Academic Dashboard</h3><p>Built interactive dashboards and visualizations to communicate insights effectively.</p><div class="tags"><span>Power BI</span><span>Excel</span><span>Visualization</span></div></article>
       <article class="project-card"><span>03</span><h3>Data Cleaning & Preprocessing</h3><p>Applied practical data-cleaning and preprocessing workflows to create analysis-ready datasets.</p><div class="tags"><span>Python</span><span>Pandas</span><span>Excel</span></div></article>
@@ -270,5 +291,31 @@
 </div>
 
 <script src="script.js"></script>
-</body>
+<script>
+document.querySelectorAll('.demo').forEach(card=>{
+ const buttons=card.querySelectorAll('button')
+ buttons.forEach((button,k)=>button.onclick=()=>{
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',j===k))
+ card.querySelectorAll('.plot').forEach((p,j)=>p.hidden=j!==k)
+ })
+})
+// Rotating ribbon of points
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d')
+canvas.width=canvas.height=1000
+function draw(time){
+ ctx.clearRect(0,0,1000,1000)
+ for(let i=0;i<120;i++){
+ const u=i*Math.PI/60,t=u+time*.00024
+ for(let j=-12;j<=12;j++){
+ const r=307+117*Math.cos(3*t)*j/12
+ const x=500+r*Math.cos(u),y=495+r*Math.sin(u)*.79+105*Math.sin(3*t)*j/12-75*Math.cos(u)
+ ctx.fillStyle=j>0?'#acffce':'#82bdff'
+ ctx.globalAlpha=.55+.4*Math.cos(t*3+j*.09)
+ ctx.beginPath();ctx.arc(x,y,2.1+Math.abs(j)*.14,0,7);ctx.fill()
+ }}
+ if(time<4900&&!matchMedia('(prefers-reduced-motion: reduce)').matches)requestAnimationFrame(now=>draw(now-start))
+}
+const start=performance.now();draw(0)
+</script></body>
 </html>
+
