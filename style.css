@@ -22,13 +22,16 @@ dialog::backdrop{background:#141311cc;backdrop-filter:blur(5px)}
 #contact .write{background:var(--ink);color:white;padding:14px 28px;border-radius:32px}
 #contact .write:hover{background:#ac3510}
 
-@font-face{font-family:RKArrow;src:url(data:font/woff;base64,d09GRgABAAAAAAJoAAoAAAAAAogAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAABPUy8yAAABZAAAAC0AAABgZpZnLWNtYXAAAAGcAAAAKgAAADQADCHqZ2x5ZgAAAdAAAAAsAAAALGdLNX1oZWFkAAAA9AAAADYAAAA2MWCbvWhoZWEAAAEsAAAAHgAAACQG+wN9aG10eAAAAZQAAAAIAAAACAcrAGlsb2NhAAAByAAAAAYAAAAGABYAAG1heHAAAAFMAAAAFgAAACAABAALbmFtZQAAAfwAAABUAAAAYxmldc5wb3N0AAACUAAAABYAAAAsc3h02AABAAAAAQAAcEAKyF8PPPUAAwPoAAAAAOdRq+sAAAAA51Gr6wBpABkDPgLuAAAAAwACAAAAAAAAeJxjYGRgYA76nwUklzNkMmQy2zEARVAAEwBcCwOAAAB4nGNgZGBgYGLgZADRIBYaAAABjwAQAAB4nGNgZp7GOIGBlYGFgTigAGPYAwEDg+J0xenMQf+zGBiYgximYaoFAASxBowAAAADhAAAA6cAaXicY2BgYGJgYGAGYhEgyQimWRgUgDQLEAL5itP//4eQ97LA8gwAXHsHFAAAAAAAAAAWAAAAAQBpABkDPgLuAAgAADcBITUhESMRAWkCF/4+AoBu/elpAhdu/YABwv3pAHicLYhBCoAgFESfJlSb6gZ5ivau3XkDF+JGED6I10+jNzDMG8DwoJgotq8nmnXYgjL7eC7Of2sO7uCtE6k9pNxKFAIei0NGKn14ItMoROQFVNAL/HicY2BiwA+A8oxMrIlFRfnlAAckAjgAAA==) format("woff");unicode-range:U+2197}
-a{font-family:RKArrow,DM,Arial,sans-serif;font-variant-emoji:text}
+
 header div{display:flex;align-items:center;gap:7px}
-header b{position:relative;display:block;width:25px;height:25px;font-size:0;overflow:hidden}
-header b::before,header b::after{content:"";position:absolute;inset:0;background:linear-gradient(currentColor,currentColor) center/100% 4px no-repeat,linear-gradient(currentColor,currentColor) center/4px 100% no-repeat}
-header b::after{transform:rotate(45deg)}
+a svg{vertical-align:-.05em;width:.88em;height:.88em;margin-left:.32em}
+.photo{position:relative}
+.photo img{position:absolute;display:block;margin:0;width:84%;top:1%;left:8%}
 @media(max-width:760px){
- .person .photo{position:relative;flex:none;aspect-ratio:1;min-height:0}
- .person .photo img{position:absolute;display:block;width:84%;left:8%;top:1%;margin:0}
+ .person{display:grid;justify-items:center;gap:14px;text-align:center}
+ .person .photo{width:clamp(112px,33vw,146px);height:clamp(112px,33vw,146px);margin:0}
+ .person h1{font-size:28px;line-height:1.2}
+ .person p{margin:4px 0 0}
+ .links{margin-top:16px}
+ .links a{font-size:clamp(12px,3.35vw,14px)}
 }
